@@ -668,6 +668,498 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
   .ar .qtab{padding:0}
   .ar .qtab>span{padding:12px 4px;text-align:center;font-size:14px}
 }
+
+/* =================== 맨 위(히어로) 제외 전부 흰 배경으로 통일 =================== */
+.ar{background:#fff}
+.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#fff;border:0}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top:1px solid var(--line)}
+.ar .collab{border-top:0}
+/* showcase: light version */
+.ar .showcase{color:var(--ink)}
+.ar .showcase .eyebrow{color:var(--p-500)}
+.ar .showcase .sec-desc{color:var(--sub)}
+.ar .showcase .gtabs{background:var(--p-100);border:0}
+.ar .showcase .gtab>span{color:var(--p-700)}
+.ar .showcase .gtab:has(input:checked)>span{background:#fff;color:var(--p-700);box-shadow:0 4px 14px rgba(79,39,168,.18)}
+.ar .sc-stage{background:var(--p-50);border:1px solid var(--line);box-shadow:0 20px 50px rgba(79,39,168,.08)}
+.ar .showcase .tab>span{border-color:var(--p-200);color:var(--p-700);background:#fff}
+.ar .showcase .tab:hover>span{border-color:var(--p-300)}
+.ar .showcase .tab:has(input:checked)>span{background:var(--p-500);border-color:var(--p-500);color:#fff}
+.ar .sc-note{color:var(--sub)}
+.ar .showcase .scap,.ar .showcase .scap b{color:var(--ink)}
+.ar .showcase .scap{color:var(--sub)}
+.ar .car-foot .cn{color:var(--p-700)}
+.ar .arw>span{box-shadow:0 8px 20px rgba(79,39,168,.25)}
+.ar .showcase .vbox{background:#120b26}
+.ar .soon{background:linear-gradient(150deg,var(--p-100),#fff);border:1px dashed var(--p-300);color:var(--p-700)}
+.ar .soon b{color:var(--p-600);border-color:var(--p-300)}
+/* cards keep a subtle lilac tone so they still stand out on white */
+.ar .cstep,.ar .plan:not(.featured),.ar .ca,.ar #events .ev:not(.hot),.ar .nitem,.ar .pstep,.ar .stat{box-shadow:0 10px 30px rgba(79,39,168,.06)}
+.ar .nitem{background:#fff}
+/* =================== 여백 줄이기 · 한눈에 들어오게 =================== */
+.ar section{padding:60px 0}
+.ar .hero{padding:72px 0 92px}
+.ar #intro{padding:0 0 8px !important}
+.ar .stats{margin-top:-60px}
+.ar .stat{padding:20px 22px}
+.ar .stat strong{font-size:28px;line-height:1.2}
+.ar .eyebrow{margin-bottom:8px}
+.ar .sec-title{font-size:clamp(26px,3.4vw,34px)}
+.ar .sec-desc{margin-top:8px;font-size:15.5px}
+/* quality */
+.ar .qhead{margin-top:18px}
+.ar .qpanel{margin-top:20px}
+.ar .plans{gap:16px}
+.ar .plan{padding:26px 24px}
+.ar .plan hr{margin:16px 0}
+.ar .plan li{padding:3px 0 3px 22px;font-size:14px}
+.ar .plan li::before{top:10px}
+.ar .plan ul+.grp{margin-top:12px}
+.ar .plan ul.gap{margin-top:12px}
+/* showcase */
+.ar .sc-stage{margin-top:20px;padding:16px}
+.ar .sc-bar{margin-bottom:12px}
+.ar .showcase .scap{margin-top:8px}
+.ar .car-foot{margin-top:8px}
+/* events */
+.ar .events{margin-top:22px;gap:14px}
+.ar #events .ev{padding:20px 22px 18px}
+.ar #events .ev .reward{font-size:19px}
+.ar #events .ev .info{margin-top:6px;padding-top:8px}
+.ar .legend{margin-top:14px}
+/* collab */
+.ar .collab{padding-top:20px !important}
+.ar .callout{margin-top:20px;padding:16px 18px;font-size:16px}
+.ar .cfilters{margin-top:18px}
+.ar .ctools{margin-top:12px}
+.ar .cgrid{margin-top:14px}
+.ar .dsec{margin-top:32px;padding-top:24px}
+.ar .dgrid{margin-top:14px;gap:12px}
+/* notices: compact one-per-line list */
+.ar .nlist{margin-top:20px;gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(79,39,168,.06)}
+.ar .nitem{border:0;border-radius:0;box-shadow:none;padding:12px 18px;gap:14px;align-items:center}
+.ar .nitem+.nitem{border-top:1px solid var(--line)}
+.ar .nitem:nth-child(even){background:var(--p-50)}
+.ar .nitem .n{width:26px;height:26px;font-size:12px;border-radius:8px;margin-top:0}
+.ar .nitem p{font-size:14.5px;line-height:1.6}
+/* process */
+.ar .psteps{margin-top:22px}
+.ar .pstep{padding:16px 12px 14px}
+.ar .period{margin-top:14px;padding:14px 20px}
+.ar .pnote{margin-top:10px}
+/* estimate */
+.ar .calc{margin-top:22px}
+.ar .cstep{padding:20px 22px;margin-bottom:12px}
+.ar .cgroup{margin-top:14px}
+.ar .chip>span{min-height:52px}
+.ar .qty{min-height:52px}
+.ar .chip.big>span{padding:12px 14px}
+.ar .mini-total{margin-bottom:12px}
+.ar .calc-side{padding:22px}
+.ar .lines{margin:14px 0;padding:10px 0}
+@media (min-width:901px){.ar .mini-total{display:none}}
+/* =================== 통일감: 흰 카드 + 연보라 테두리 + 보라 포인트 하나 =================== */
+.ar{--card-bd:1.5px solid var(--line);--card-sh:0 12px 32px rgba(79,39,168,.07);--rad:18px}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .cstep,.ar .pstep,.ar .stat,.ar .sc-stage,.ar .nlist,.ar .calc-side,.ar .da-media{border-radius:var(--rad)}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .cstep,.ar .pstep,.ar .stat{border:var(--card-bd);box-shadow:var(--card-sh)}
+/* 추천(풀 퀄리티) 카드: 진한 배경 대신 보라 테두리 강조 */
+.ar .plan.featured{background:#fff;color:var(--ink);border:2px solid var(--p-500);box-shadow:0 16px 40px rgba(124,77,236,.16)}
+.ar .plan.featured .cap{color:var(--sub)}
+.ar .plan.featured hr{border-color:var(--line)}
+.ar .plan.featured .grp{color:var(--p-500)}
+.ar .plan.featured li::before{border-color:var(--p-500)}
+.ar .plan .tag{background:var(--p-500);color:#fff}
+/* 이벤트 */
+.ar #events .ev.hot{background:#fff;color:var(--ink);border:2px solid var(--p-500)}
+.ar #events .ev.hot .tag{color:var(--p-500)}
+.ar #events .ev.hot .cond{color:var(--sub)}
+.ar #events .ev.hot .info{border-color:var(--line);color:var(--sub)}
+.ar .ca-ev.hot,.ar .ca-ev{background:var(--p-50);border:1px solid var(--p-200);color:var(--p-700)}
+.ar .chip.desc .evx{color:var(--p-600)}
+/* 견적 창: 흰 카드 + 보라 테두리 */
+.ar .calc-side{background:#fff;color:var(--ink);border:2px solid var(--p-500);box-shadow:0 18px 44px rgba(124,77,236,.14)}
+.ar .calc-side h3{color:var(--p-600);letter-spacing:0}
+.ar .calc-side .total{color:var(--p-700)}
+.ar .calc-side .total-note{color:var(--sub)}
+.ar .calc-side .lines{border-color:var(--line)}
+.ar .calc-side .lines>div span{color:var(--ink)}
+.ar .calc-side .lines .neg b,.ar .calc-side .lines .pos b{color:var(--p-600)}
+.ar .calc-side .lines .sub{border-top-color:var(--line)}
+.ar .calc-side .copy-hint{color:var(--sub)}
+.ar .calc-side .copy-hint b{color:var(--ink)}
+.ar .calc-side .msg{background:var(--p-50);border:1px solid var(--line)}
+.ar .calc-side .msg .mfill{background:#fff}
+.ar .calc-side .btn-primary{background:var(--p-500);color:#fff;border:0}
+.ar .calc-side .btn-primary:hover{background:var(--p-600);box-shadow:0 10px 24px rgba(124,77,236,.3)}
+.ar .calc-side .warn-box{background:var(--p-50);color:var(--p-700)}
+.ar .reset-wrap{border-top-color:var(--line)}
+.ar .resetbtn{border-color:var(--line);color:var(--sub)}
+.ar .resetbtn:hover{border-color:var(--p-300);color:var(--p-700)}
+.ar .mini-total{background:var(--p-500)}
+/* 강조 박스들도 같은 톤 */
+.ar .callout,.ar .period{background:var(--p-50);border:1.5px solid var(--p-200)}
+.ar .notice-bar{background:var(--p-50)}
+/* =================== 불필요한 효과 제거 =================== */
+.ar *,.ar *::before,.ar *::after{transition:none !important}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .cstep,.ar .pstep,.ar .stat,.ar .sc-stage,.ar .nlist,.ar .calc-side,.ar .plan.featured,.ar .hero-v,.ar .btn,.ar .arw>span,.ar .mini-total,.ar .gtab>span,.ar .qtab>span,.ar .chip>span,.ar .qty,.ar .ev,.ar .da-media{box-shadow:none !important}
+.ar .plan:hover,.ar .ev:hover,.ar .ca:hover,.ar .btn:hover,.ar .arw:hover>span{transform:none !important}
+.ar a.da-media:hover{opacity:1}
+.ar .hero::after{display:none}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span{box-shadow:none;outline:1.5px solid var(--p-300)}
+/* =================== 구분감 =================== */
+/* 영역 사이: 얇은 선 대신 연한 띠로 확실히 구분 */
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top:10px solid #eef0f4}
+.ar .collab{border-top:0}
+/* 영역 제목 라벨을 배지로 */
+.ar .eyebrow{background:var(--p-100);color:var(--p-700);padding:4px 10px;border-radius:8px;font-size:11.5px;letter-spacing:.12em}
+/* 기본 카드는 흰색 + 테두리, 강조 카드는 연보라 채움 + 보라 테두리 */
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat{background:#fff;border:1.5px solid #e1e4ea}
+.ar .plan.featured,.ar #events .ev.hot{background:#f4f5f8;border:2px solid var(--p-500)}
+.ar .plan.featured h3{color:var(--p-700)}
+/* 견적 단계: 제목줄을 내용과 분리 */
+.ar .cstep{background:#fff;border:1.5px solid #e1e4ea}
+.ar .cstep>h3{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.ar .cstep>h3+.hint{margin-top:-4px}
+.ar .chip>span,.ar .qty{background:#faf9fd;border-color:#e1e4ea}
+.ar .chip input:checked+span,.ar .qty:has(input:not([value="0"]):checked){background:var(--p-50);border-color:var(--p-500);box-shadow:none}
+/* 예상 견적 창: 윗부분(금액)을 보라색 띠로 구분 */
+.ar .calc-side{padding:0;overflow:hidden}
+.ar .calc-side>h3:first-child{margin:0;padding:18px 22px 0;background:var(--p-500);color:#e3e6ec}
+.ar .calc-side>.total{margin:0;padding:2px 22px 4px;background:var(--p-500);color:#fff}
+.ar .calc-side>.total-note{margin:0;padding:0 22px 16px;background:var(--p-500);color:rgba(255,255,255,.8)}
+.ar .calc-side>.lines,.ar .calc-side>.req-t,.ar .calc-side>.copy-hint,.ar .calc-side>.msg,.ar .calc-side>.side-btns,.ar .calc-side>.warn-box,.ar .calc-side>.reset-wrap{margin-left:22px;margin-right:22px}
+.ar .calc-side>.reset-wrap{margin-bottom:18px}
+.ar .calc-side>.msg{width:auto;box-sizing:border-box}
+.ar .calc-side>.lines{border-top:0}
+/* 협업작가 카드 이미지와 내용 사이 선 */
+.ar .ca-media{border-bottom:1px solid #e1e4ea}
+/* =================== 배경은 살짝 연보라, 카드·버튼은 흰색 =================== */
+.ar{background:#f5f6f8}
+.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f5f6f8}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top:1px solid #e3e6ec}
+/* 예약결제 이벤트: 다른 이벤트 카드와 동일 */
+.ar #events .ev.hot{background:#fff;border:1.5px solid #e1e4ea;color:var(--ink)}
+/* 강조 퀄리티 카드도 흰색 바탕 + 보라 테두리만 */
+.ar .plan.featured{background:#fff}
+/* 버튼·선택 칸·탭: 색 채움 없이 흰색 */
+.ar .chip>span,.ar .qty,.ar .chip.toggle>span{background:#fff;border-color:#e1e4ea}
+.ar .chip input:checked+span,.ar .qty:has(input:not([value="0"]):checked){background:#fff;border-color:var(--p-500);color:var(--p-700)}
+.ar .qtabs,.ar .showcase .gtabs,.ar .mseg{background:#fff;border:1.5px solid #e1e4ea}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .mchip input:checked+span{background:var(--p-500);color:#fff;outline:0}
+.ar .mchip input:checked+span em{color:#e3e6ec}
+.ar .sel,.ar .crow .apick .sel{background:#fff}
+.ar .cf.rec>span{background:#fff}
+.ar .sc-stage{background:#fff;border:1.5px solid #e1e4ea}
+.ar .showcase .tab>span{background:#fff}
+.ar .callout,.ar .period{background:#fff;border:1.5px solid #e1e4ea}
+.ar .nitem,.ar .nitem:nth-child(even){background:#fff}
+.ar .eyebrow{background:#fff;border:1px solid #e1e4ea}
+.ar .resetbtn{background:#fff}
+/* 풀 퀄리티(추천) 카드 강조 */
+
+.ar .plan.featured h3{color:var(--p-700);font-size:21px}
+.ar .plan.featured .cap{color:var(--p-600);font-weight:700}
+.ar .plan .tag{font-size:12px;padding:5px 12px}
+.ar .calc .chip.big .rec-b{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;color:#fff;background:var(--p-500);border-radius:6px;padding:1px 6px;vertical-align:2px}
+/* 그라데이션 최소화: 맨 위 배경 하나만 단순하게 */
+.ar .hero{background:linear-gradient(160deg,#1f2330 0%,#2f3446 100%)}
+.ar .hero h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:#c9cfdc}
+.ar .plan .tag{background:var(--p-500)}
+.ar .pstep .pn{background:var(--p-500)}
+.ar .soon,.ar .soon2{background:var(--p-50)}
+.ar .callout,.ar .period{background:#fff}
+.ar .calc-side,.ar #events .ev.hot{background:#fff}
+.ar .showcase{background:#f5f6f8}
+/* 계산기 글씨: 더 진하고 또렷하게 */
+.ar .calc{--sub:#4d4763}
+.ar .calc .cstep>h3{color:#1c1630}
+.ar .calc .hint{color:#4d4763;font-size:13.5px}
+.ar .calc .cgroup>b{font-size:13.5px;letter-spacing:.02em;color:var(--p-700)}
+.ar .calc .chip>span,.ar .calc .qty{color:#1c1630}
+.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em{color:var(--p-700);font-weight:700}
+.ar .calc .chip.desc>span small{color:#4d4763;font-size:13px}
+.ar .calc .chip.desc>span b em{color:var(--p-700)}
+.ar .calc .qty .memo{color:#5b5475;font-size:11px}
+.ar .calc .illu-l{color:var(--p-700);font-size:13px}
+.ar .calc .mchip>span{color:var(--p-900)}
+.ar .calc .mchip>span em{color:var(--p-600)}
+.ar .calc .fl{color:#1c1630}
+.ar .calc .chip.toggle>span em{color:var(--p-700)}
+.ar .calc .stp .qn{color:#1c1630;font-weight:800}
+.ar .calc .incx{color:var(--p-700)}
+.ar .calc-side .lines>div span{color:#2a2440}
+.ar .calc-side .copy-hint{color:#4d4763}
+.ar .calc-side .msg{color:#1c1630}
+@media (max-width:900px){
+  .ar section{padding:44px 0}
+  .ar .hero{padding:56px 0 84px}
+  .ar .stats{margin-top:-52px}
+}
+
+/* =================== 눈이 편한 차분한 색 (채도 낮춤) =================== */
+.ar{--p-50:#f4f5f8;--p-100:#ebe7f4;--p-200:#d7d0e8;--p-300:#b8acd6;--p-400:#9585bd;--p-500:#6f5fa8;--p-600:#5c4d92;--p-700:#483c78;--p-900:#1d2130;--line:#e1e4ea;--sub:#5f5a72}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f5f6f8}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media{border-color:#e1e4ea}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e6ec}
+.ar .stat strong{color:var(--p-600)}
+.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{text-decoration-color:var(--p-300)}
+.ar .dup.o{background:#e7f2ec;color:#2f6b4c}
+.ar .dup.t{background:#f6efdc;color:#7a5a1e}
+.ar .dup.x{background:#f5e6eb;color:#8a3a57}
+/* 풀 퀄리티: 처음처럼 진한 카드 (단색) */
+.ar .plan.featured{background:#2f3446;color:#fff;border:0}
+.ar .plan.featured h3{color:#fff;font-size:21px}
+.ar .plan.featured .cap{color:rgba(255,255,255,.72);font-weight:600}
+.ar .plan.featured hr{border-color:rgba(255,255,255,.18)}
+.ar .plan.featured .grp{color:#c9cfdc}
+.ar .plan.featured li::before{border-color:#c9cfdc}
+.ar .plan .tag{background:#c9cfdc;color:#1d2130}
+/* 영역 설명 글씨: 줄바꿈 없이 한 줄로 (좁은 화면에서만 자연스럽게 줄바꿈) */
+.ar .sec-desc{max-width:none}
+@media (min-width:901px){.ar .quality .sec-desc{white-space:nowrap}}
+
+/* =================== 견적 계산기: 위쪽(풀 퀄리티 카드·맨 위)에서 쓴 색으로 통일 =================== */
+.ar .calc{--dk:#2f3446;--lv:#cfd4df;--lvbg:#f3f4f7}
+.ar .calc .cstep>h3 i{background:var(--dk);color:#fff}
+.ar .calc .cgroup>b,.ar .calc .illu-l{color:var(--dk)}
+.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em{color:var(--dk)}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(input:not([value="0"]):checked){border-color:var(--dk);border-width:2px;color:var(--dk);background:#fff}
+.ar .calc .mseg{border-color:var(--lv)}
+.ar .calc .mchip>span{color:var(--dk)}
+.ar .calc .mchip>span em{color:#6b7286}
+.ar .calc .mchip input:checked+span{background:var(--dk);color:#fff}
+.ar .calc .mchip input:checked+span em{color:var(--lv)}
+.ar .calc .chip.toggle>span i{border-color:var(--lv)}
+.ar .calc .chip.toggle input:checked+span i{background:var(--dk);border-color:var(--dk)}
+.ar .calc .crow .apick .sel{border-color:var(--dk);color:var(--dk)}
+.ar .calc .stp .sv>span,.ar .calc .stp .gm,.ar .calc .stp .gp{border-color:var(--lv);color:var(--dk)}
+.ar .calc .stp .sv:hover>span{background:var(--lvbg)}
+.ar .calc .incx,.ar .calc .chip.desc .evx{color:var(--dk)}
+.ar .calc .ev4box{border-color:var(--lv);background:var(--lvbg)}
+.ar .calc .mini-total{background:var(--dk)}
+/* 예상 견적 창 */
+.ar .calc .calc-side{border-color:var(--dk)}
+.ar .calc .calc-side>h3:first-child,.ar .calc .calc-side>.total,.ar .calc .calc-side>.total-note{background:var(--dk)}
+.ar .calc .calc-side>h3:first-child{color:var(--lv)}
+.ar .calc .calc-side .req-t{color:var(--dk)}
+.ar .calc .calc-side .lines .neg b,.ar .calc .calc-side .lines .pos b{color:var(--dk)}
+.ar .calc .calc-side .msg{background:var(--lvbg);border-color:var(--lv)}
+.ar .calc .calc-side .msg .mh{color:var(--dk)}
+.ar .calc .calc-side .msg .mfill{border-color:var(--lv)}
+.ar .calc .calc-side .btn-primary{background:var(--dk)}
+.ar .calc .calc-side .btn-primary:hover{background:#232838}
+.ar .calc .calc-side .warn-box{background:var(--lvbg);color:var(--dk)}
+.ar .calc .resetbtn:hover{border-color:var(--lv);color:var(--dk)}
+/* 계산기 안 남은 보라 요소도 같은 회청색 톤으로 */
+.ar .calc .chip>span,.ar .calc .qty{border-color:#dfe2ea}
+.ar .calc .cstep{border-color:#dfe2ea}
+.ar .calc .cstep>h3{border-bottom-color:#e6e8ee}
+.ar .calc .crow .apick .sel{background:#fff}
+.ar .calc .ev4box .sel,.ar .calc .sel{border-color:#cfd4df}
+.ar .calc .calc-side .lines{border-color:#e6e8ee}
+.ar .calc .calc-side .lines .sub{border-top-color:#e6e8ee}
+.ar .calc .reset-wrap{border-top-color:#e6e8ee}
+.ar .calc .resetbtn{border-color:#dfe2ea}
+.ar .calc .chip:hover>span{border-color:#b9bfcc}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#5a6072}
+
+/* =================== 페이지 전체: 차분한 회청색(차콜 네이비) 톤 =================== */
+.ar{--p-50:#f4f5f8;--p-100:#e9ebf0;--p-200:#d5d9e2;--p-300:#b6bccb;--p-400:#8f97aa;--p-500:#4a5168;--p-600:#3b4256;--p-700:#2f3446;--p-900:#1d2130;--line:#e1e4ea;--sub:#5a6072}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#2f3446;border-color:#2f3446;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#2f3446}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f4f5f8;border-color:#d5d9e2;color:#2f3446}
+.ar .soon,.ar .soon2{background:#eef0f4}
+
+/* =================== 페이지 전체: 쿨톤 베이지(그레이지) =================== */
+.ar{--p-50:#f6f4f0;--p-100:#ece8e1;--p-200:#ddd7cd;--p-300:#c4bcaf;--p-400:#a39b8e;--p-500:#6f685e;--p-600:#5d574e;--p-700:#4a453e;--p-900:#2e2b27;--line:#e4dfd6;--sub:#6a655d;--ink:#2b2824}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f4f2ee}
+.ar .hero{background:#4a453e}
+.ar .hero h1 em{color:#dcd4c6}
+.ar .plan.featured{background:#4a453e}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#dcd4c6;border-color:#dcd4c6}
+.ar .plan .tag{background:#dcd4c6;color:#2e2b27}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#4a453e;border-color:#4a453e;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#4a453e}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f6f4f0;border-color:#ddd7cd;color:#4a453e}
+.ar .soon,.ar .soon2{background:#ece8e1;color:#4a453e}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#e4dfd6}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e6e1d8}
+.ar .calc{--dk:#4a453e;--lv:#d6cfc3;--lvbg:#f6f4f0}
+.ar .calc .mchip>span em{color:#7d766b}
+.ar .calc .calc-side .btn-primary:hover{background:#3b3732}
+.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#e4dfd6}
+.ar .calc .chip:hover>span{border-color:#c4bcaf}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#6a655d}
+
+/* =================== 페이지 전체: 겨울 쿨톤 연보라 =================== */
+.ar{--p-50:#f5f5fb;--p-100:#ebebf6;--p-200:#d9d8ec;--p-300:#bdbbdb;--p-400:#9896c0;--p-500:#6c6a99;--p-600:#5a5886;--p-700:#45446d;--p-900:#2a2945;--line:#e2e1ef;--sub:#62617a;--ink:#26253a}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f4f4fa}
+.ar .hero{background:#45446d}
+.ar .hero h1 em{color:#d9d8f0}
+.ar .plan.featured{background:#45446d}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#d9d8f0;border-color:#d9d8f0}
+.ar .plan .tag{background:#d9d8f0;color:#2a2945}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#45446d;border-color:#45446d;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#45446d}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f5f5fb;border-color:#d9d8ec;color:#45446d}
+.ar .soon,.ar .soon2{background:#ebebf6;color:#45446d}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#e2e1ef}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e4e3f0}
+.ar .stat strong{color:#45446d}
+.ar .calc{--dk:#45446d;--lv:#d4d3e8;--lvbg:#f5f5fb}
+.ar .calc .mchip>span em{color:#7c7aa3}
+.ar .calc .calc-side .btn-primary:hover{background:#38375a}
+.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#e2e1ef}
+.ar .calc .chip:hover>span{border-color:#bdbbdb}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#62617a}
+.ar .dup.o{background:#e6f1ef;color:#2f6660}
+.ar .dup.t{background:#f2eee0;color:#6f5d2a}
+.ar .dup.x{background:#efe6ef;color:#7d3f6d}
+
+/* =================== 견적 계산기: 선택한 항목 확실히 구분 =================== */
+.ar .calc .chip>span{position:relative}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#e9e8f6;border:2px solid #45446d;color:#26253a;font-weight:700}
+.ar .calc .chip input:checked+span::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#45446d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty{position:relative}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#45446d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked) .stp .sv>span{background:#fff}
+.ar .calc .chip.toggle input:checked+span::after{display:none}
+.ar .calc .chip.toggle input:checked+span{background:#e9e8f6}
+/* =================== 깔끔한 겨울 페리윙클 (최종) =================== */
+.ar{--p-50:#f6f7fd;--p-100:#eef0fc;--p-200:#d6d8f3;--p-300:#b7baea;--p-400:#9497dc;--p-500:#6568c8;--p-600:#5457b6;--p-700:#5457b6;--p-900:#1f2147;--line:#e4e6f2;--sub:#5d6080;--ink:#1f2140}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f7f8fc}
+.ar .hero{background:#5457b6}
+.ar .hero h1 em{color:#e3e4fb}
+.ar .plan.featured{background:#5457b6}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#e3e4fb;border-color:#e3e4fb}
+.ar .plan .tag{background:#e3e4fb;color:#1f2147}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#5457b6;border-color:#5457b6;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#5457b6}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f6f7fd;border-color:#d6d8f3;color:#5457b6}
+.ar .soon,.ar .soon2{background:#eef0fc;color:#5457b6}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#e4e6f2}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e6e8f3}
+.ar .stat strong{color:#5457b6}
+.ar .calc{--dk:#5457b6;--lv:#d3d5f2;--lvbg:#f6f7fd}
+.ar .calc .mchip>span em{color:#7a7db8}
+.ar .calc .calc-side .btn-primary:hover{background:#4447a0}
+.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#e4e6f2}
+.ar .calc .chip:hover>span{border-color:#b7baea}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#5d6080}
+.ar .dup.o{background:#e6f1ef;color:#2f6660}
+.ar .dup.t{background:#f2eee0;color:#6f5d2a}
+.ar .dup.x{background:#efe6ef;color:#7d3f6d}
+
+/* =================== 견적 계산기: 선택한 항목 확실히 구분 =================== */
+.ar .calc .chip>span{position:relative}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#ecedfd;border:2px solid #5457b6;color:#1f2140;font-weight:700}
+.ar .calc .chip input:checked+span::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#5457b6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty{position:relative}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#5457b6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked) .stp .sv>span{background:#fff}
+.ar .calc .chip.toggle input:checked+span::after{display:none}
+.ar .calc .chip.toggle input:checked+span{background:#ecedfd}
+
+.ar .hero{background:#4f52ad}
+.ar .hero h1 em{color:#dfe1ff}
+.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#4447a0;text-decoration-color:#b7baea}
+.ar .ca-kind{color:#6568c8}
+.ar .grp{color:#6568c8}
+.ar .plan li::before{border-color:#6568c8}
+.ar .eyebrow{color:#4447a0}
+/* =================== 웜 차콜 + 살구 오렌지 (최종) =================== */
+.ar{--p-50:#fbf6f2;--p-100:#fbeee5;--p-200:#f3d7c4;--p-300:#f0b48f;--p-400:#eba57a;--p-500:#e07a3f;--p-600:#2b2522;--p-700:#2b2522;--p-900:#1f1a17;--line:#eee6df;--sub:#6b625b;--ink:#2a2320}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#faf8f6}
+.ar .hero{background:#2b2522}
+.ar .hero h1 em{color:#ffd9bf}
+.ar .plan.featured{background:#2b2522}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#ffd9bf;border-color:#ffd9bf}
+.ar .plan .tag{background:#ffd9bf;color:#1f1a17}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#2b2522;border-color:#2b2522;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#2b2522}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fbf6f2;border-color:#f3d7c4;color:#2b2522}
+.ar .soon,.ar .soon2{background:#fbeee5;color:#2b2522}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#eee6df}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#efe8e2}
+.ar .stat strong{color:#2b2522}
+.ar .calc{--dk:#2b2522;--lv:#f0d2bd;--lvbg:#fbf6f2}
+.ar .calc .mchip>span em{color:#b0703f}
+.ar .calc .calc-side .btn-primary:hover{background:#d2622a}
+.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#eee6df}
+.ar .calc .chip:hover>span{border-color:#f0b48f}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#6b625b}
+.ar .dup.o{background:#e6f1ef;color:#2f6660}
+.ar .dup.t{background:#f2eee0;color:#6f5d2a}
+.ar .dup.x{background:#efe6ef;color:#7d3f6d}
+
+/* =================== 견적 계산기: 선택한 항목 확실히 구분 =================== */
+.ar .calc .chip>span{position:relative}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#fff1e7;border:2px solid #2b2522;color:#2a2320;font-weight:700}
+.ar .calc .chip input:checked+span::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#2b2522 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty{position:relative}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#2b2522 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked) .stp .sv>span{background:#fff}
+.ar .calc .chip.toggle input:checked+span::after{display:none}
+.ar .calc .chip.toggle input:checked+span{background:#fff1e7}
+
+.ar .hero{background:#2b2522}
+.ar .hero h1 em{color:#ffbf94}
+.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#d2622a;text-decoration-color:#f0b48f}
+.ar .ca-kind{color:#e07a3f}
+.ar .grp{color:#e07a3f}
+.ar .plan li::before{border-color:#e07a3f}
+.ar .eyebrow{color:#d2622a}
+
+/* 오렌지 포인트 정리: 선택·강조는 오렌지, 큰 면(맨 위·풀 퀄리티)은 웜 차콜 */
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#e07a3f;border-color:#e07a3f;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#e07a3f}
+.ar .calc{--dk:#e07a3f;--lv:#f0d2bd;--lvbg:#fbf6f2}
+.ar .calc .cstep>h3 i{background:#2b2522}
+.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em,.ar .calc .cgroup>b,.ar .calc .illu-l{color:#c35a22}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#fff1e7;border-color:#e07a3f;color:#2a2320}
+.ar .calc .chip input:checked+span::after,.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{background-color:#e07a3f}
+.ar .calc .calc-side{border-color:#2b2522}
+.ar .calc .calc-side>h3:first-child,.ar .calc .calc-side>.total,.ar .calc .calc-side>.total-note{background:#2b2522}
+.ar .calc .calc-side>h3:first-child{color:#ffbf94}
+.ar .calc .calc-side .btn-primary{background:#e07a3f}
+.ar .calc .calc-side .btn-primary:hover{background:#c96a32}
+.ar .calc .calc-side .req-t,.ar .calc .calc-side .msg .mh{color:#c35a22}
+.ar .stat strong{color:#d2622a}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#ffbf94;border-color:#ffbf94}
+.ar .plan .tag{background:#e07a3f;color:#fff}
+.ar .badge i{background:#ffbf94;box-shadow:0 0 0 4px rgba(255,191,148,.25)}
+
+/* =================== 통일: 이 페이지 팔레트 색만 사용 =================== */
+/* 차콜 #2b2522 · 본문 #2a2320 · 보조 #6b625b · 오렌지 #e07a3f · 진한 오렌지 #c35a22 · 살구 #ffbf94
+   크림 #fff1e7 · 연크림 #fbf6f2 · 배경 #faf8f6 · 선 #eee6df · 진한 선 #f0d2bd */
+.ar{--ink:#2a2320;--sub:#6b625b;--line:#eee6df}
+.ar .nitem p,.ar .mem-notice li,.ar .mem-notice p,.ar .pstep p,.ar .pnote,.ar .ca-desc,.ar .ca-note,.ar .ev .cond,.ar .ev .info{color:#6b625b}
+.ar .nitem p strong{color:#c35a22}
+.ar .calc .cstep>h3,.ar .calc .chip>span,.ar .calc .qty,.ar .calc .nn,.ar .calc .nm,.ar .calc .fl,.ar .calc .stp .qn,.ar .calc-side .lines>div span,.ar .calc-side .msg,.ar .ty-i{color:#2a2320}
+.ar .calc .hint,.ar .calc .qty .memo,.ar .calc .chip.desc>span small,.ar .calc-side .copy-hint{color:#6b625b}
+.ar .calc .mchip>span em,.ar .calc .chip>span em .np{color:#c35a22}
+.ar .sel,.ar .calc .sel,.ar .calc .crow .apick .sel{background:#fff;border-color:#f0d2bd;color:#2a2320}
+.ar .calc .calc-side .lines,.ar .calc .calc-side .lines .sub,.ar .calc .reset-wrap,.ar .ln{border-color:#eee6df}
+.ar .calc .resetbtn{border-color:#eee6df;color:#6b625b}
+.ar #events .ev,.ar #events .ev.hot{border-color:#eee6df}
+/* 중복 신청 표시도 팔레트 안에서 구분 */
+.ar .dup.o{background:#fff1e7;color:#c35a22}
+.ar .dup.t{background:#fbf6f2;color:#6b625b;border:1px solid #eee6df}
+.ar .dup.x{background:#2b2522;color:#fff}
+/* 영상 자리·이미지 자리 배경: 차콜 */
+.ar .vbox,.ar .showcase .vbox,.ar .ca-media{background:#2b2522}
+.ar .soon,.ar .soon2,.ar .ca-st{background:#fbf6f2;border-color:#f0d2bd}
+.ar .soon2 b,.ar .soon b{color:#c35a22}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fff1e7;border-color:#f0d2bd;color:#c35a22}
+.ar .ca-kind{color:#e07a3f}
+.ar .calc .incx{color:#c35a22}
+
+.ar .stat strong,.ar .eyebrow,.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#c35a22}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#eee6df}
+.ar .mem-notice,.ar .chip>span,.ar .cf>span{border-color:#eee6df}
+.ar .soon b,.ar .soon2 b{border-color:#f0d2bd}
+.ar .ev4box .sel,.ar .calc .ev4box .sel{border-color:#f0d2bd;background:#fff}
+.ar .chk input{accent-color:#e07a3f}
 .ar .sgroup.g-ld:has(input[name="asre-s-ld"][value="ld-over"]:checked) .sp.p-ld-over{display:block}
 .ar .sgroup.g-ld:not(:has(input[name="asre-s-ld"]:checked)) .sp.p-ld-over{display:block}
 .ar .sgroup.g-ld:has(input[name="asre-s-ld"][value="ld-full"]:checked) .sp.p-ld-full{display:block}
@@ -2626,7 +3118,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 <div class="ln  r-x-dist"><span>배포용</span><b class="won"></b></div>
 </div>
 <h3 class="req-t">의뢰서 (복사해서 보내기)</h3>
-<p class="copy-hint"><b>의뢰서 복사하기</b> 버튼을 누르거나, 버튼이 안 되면 의뢰서 칸을 <b>한 번 클릭</b> → <b>Ctrl+C</b>(휴대폰은 길게 눌러 복사)로 복사한 뒤, 의뢰서 아래쪽 빈칸을 채워서 보내주세요. 예상 금액은 확정 금액이 아니며 작업자 확인 후 안내드립니다.</p>
+<p class="copy-hint"><b>의뢰서 복사하기</b> 버튼을 누르고, 의뢰서 아래쪽 빈칸을 채워서 보내주세요. 예상 금액은 확정 금액이 아니며 작업자 확인 후 안내드립니다.</p>
 <div class="msg" tabindex="0"><span class="mh">[Live2D 리깅 의뢰 신청서]</span><br><span class="mh">━ 견적에서 선택한 내용 ━</span><br>· 신청 타입 : <span class="mc m-b-ld-basic">LD 버츄얼 / 베이직 퀄리티</span><span class="mc m-b-ld-full">LD 버츄얼 / 풀 퀄리티</span><span class="mc m-b-ld-over">LD 버츄얼 / 오버 퀄리티</span><span class="mc m-b-sd-basic">SD 버츄얼 / 베이직 퀄리티</span><span class="mc m-b-sd-animal">SD 버츄얼 / 동물형 베이직</span><span class="mc m-b-mem-simple">메모리얼 / 심플 퀄리티</span><span class="mc m-b-mem-basic">메모리얼 / 베이직 퀄리티</span><span class="mc m-b-mem-full">메모리얼 / 풀 퀄리티</span><span class="mc m-col"> (협업작가 일러스트)</span> / 일러스트 타입: <span class="mc m-il-ld-full">전신</span><span class="mc m-il-ld-half">반신</span><span class="mc m-il-ld-bust">흉상</span><span class="mc m-il-sd-full">전신</span><span class="mc m-il-mem-full">전신</span><span class="mc m-il-mem-bust">흉상</span><span class="mc m-arl"><br>· 협업작가 : <span class="mc m-ar-0">ODE</span><span class="mc m-ar-1">안미가</span><span class="mc m-ar-2">커서</span><span class="mc m-ar-3">DUSAN</span><span class="mc m-ar-4">dark jewel</span><span class="mc m-ar-5">미규</span><span class="mc m-ar-6">하이미</span><span class="mc m-ar-7">피치</span><span class="mc m-ar-8">장꽁</span><span class="mc m-ar-9">소맹꽁</span><span class="mc m-ar-10">염감</span><span class="mc m-ar-11">노와</span><span class="mc m-ar-12">cooing</span><span class="mc m-ar-13">mako001</span><span class="mc m-ar-14">비모</span><span class="mc m-ar-15">히루네</span><span class="mc m-ar-16">얌민님</span><span class="mc m-ar-17">CHO</span><span class="mc m-ar-18">sattari77</span><span class="mc m-ar-19">클로</span><span class="mc m-ar-20">nia</span><span class="mc m-ar-21">오월</span><span class="mc m-ar-22">Q.ri(큐리)</span><span class="mc m-ar-23">레버리</span></span><span class="mc m-arnone">(작가님 선택 전)</span><br>· 추가 파츠 : <span class="mc m-i-ld-0-0"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 볼 부풀리기</span><span class="mc m-i-ld-0-1"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 입 삐죽이기</span><span class="mc m-i-ld-0-2"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 혀 내밀기</span><span class="mc m-i-ld-0-3"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 단순 온/오프<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-0-4"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 단순 움직임 연동<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-0-5"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 물리 움직임 연동<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-0-6"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 귀</span><span class="mc m-i-ld-0-7"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 꼬리</span><span class="mc m-i-ld-0-8"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 세트</span><span class="mc m-i-ld-1-0"><br>&nbsp;&nbsp;&nbsp;팔 - 콘솔</span><span class="mc m-i-ld-1-1"><br>&nbsp;&nbsp;&nbsp;팔 - 마이크</span><span class="mc m-i-ld-2-0"><br>&nbsp;&nbsp;&nbsp;의상 - 상의<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-2-1"><br>&nbsp;&nbsp;&nbsp;의상 - 하의(바지)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-2-2"><br>&nbsp;&nbsp;&nbsp;의상 - 하의(치마)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-2-3"><br>&nbsp;&nbsp;&nbsp;의상 - 상하의(바지)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-2-4"><br>&nbsp;&nbsp;&nbsp;의상 - 상하의(치마)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-0"><br>&nbsp;&nbsp;&nbsp;헤어 - 앞머리<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-1"><br>&nbsp;&nbsp;&nbsp;헤어 - 단발<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-2"><br>&nbsp;&nbsp;&nbsp;헤어 - 장발1 (레이어 5개 이하)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-3"><br>&nbsp;&nbsp;&nbsp;헤어 - 장발2 (레이어 6개 이상)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-4"><br>&nbsp;&nbsp;&nbsp;헤어 - 세트(단발)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-5"><br>&nbsp;&nbsp;&nbsp;헤어 - 세트(장발1)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-ld-3-6"><br>&nbsp;&nbsp;&nbsp;헤어 - 세트(장발2)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-0-0"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 볼 부풀리기</span><span class="mc m-i-sd-0-1"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 입 삐죽이기</span><span class="mc m-i-sd-0-2"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 혀 내밀기</span><span class="mc m-i-sd-0-3"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 단순 온/오프<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-0-4"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 단순 움직임 연동<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-0-5"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 물리 움직임 연동<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-0-6"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 온/오프<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-0-7"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 귀</span><span class="mc m-i-sd-0-8"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 꼬리</span><span class="mc m-i-sd-0-9"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 세트</span><span class="mc m-i-sd-1-0"><br>&nbsp;&nbsp;&nbsp;팔 - 콘솔 (단순 온/오프)</span><span class="mc m-i-sd-1-1"><br>&nbsp;&nbsp;&nbsp;팔 - 콘솔 (버튼 연동)</span><span class="mc m-i-sd-1-2"><br>&nbsp;&nbsp;&nbsp;팔 - 마이크</span><span class="mc m-i-sd-2-0"><br>&nbsp;&nbsp;&nbsp;의상 - 상의<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-2-1"><br>&nbsp;&nbsp;&nbsp;의상 - 하의(바지)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-2-2"><br>&nbsp;&nbsp;&nbsp;의상 - 하의(치마)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-2-3"><br>&nbsp;&nbsp;&nbsp;의상 - 상하의(바지)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-2-4"><br>&nbsp;&nbsp;&nbsp;의상 - 상하의(치마)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-3-0"><br>&nbsp;&nbsp;&nbsp;헤어 - 앞머리<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-3-1"><br>&nbsp;&nbsp;&nbsp;헤어 - 단발<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-3-2"><br>&nbsp;&nbsp;&nbsp;헤어 - 장발<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-3-3"><br>&nbsp;&nbsp;&nbsp;헤어 - 세트(단발)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-sd-3-4"><br>&nbsp;&nbsp;&nbsp;헤어 - 세트(장발)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-mem-0-0"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 입모양 9종 추가</span><span class="mc m-i-mem-0-1"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 변환<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-mem-0-2"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 소품</span><span class="mc m-i-mem-0-3"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 귀</span><span class="mc m-i-mem-0-4"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 꼬리</span><span class="mc m-i-mem-0-5"><br>&nbsp;&nbsp;&nbsp;표정 및 악세서리 - 동물 세트</span><span class="mc m-i-mem-1-0"><br>&nbsp;&nbsp;&nbsp;팔 - 단순 변환</span><span class="mc m-i-mem-1-1"><br>&nbsp;&nbsp;&nbsp;팔 - 물리 변환</span><span class="mc m-none3-ld">없음</span><span class="mc m-none3-sd">없음</span><span class="mc m-none3-mem">없음</span><br>· 추가 리깅 : <span class="mc m-i-ld-4-0"><br>&nbsp;&nbsp;&nbsp;기타 - SD화</span><span class="mc m-i-ld-4-1"><br>&nbsp;&nbsp;&nbsp;기타 - 자켓 벗기</span><span class="mc m-i-mem-2-0"><br>&nbsp;&nbsp;&nbsp;배경 - 배경 흔들림</span><span class="mc m-i-mem-2-1"><br>&nbsp;&nbsp;&nbsp;배경 - 배경 소품 흔들림<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-mem-3-0"><br>&nbsp;&nbsp;&nbsp;상호작용 - 변환만</span><span class="mc m-i-mem-3-1"><br>&nbsp;&nbsp;&nbsp;상호작용 - 클릭 상호작용 추가<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-mem-3-2"><br>&nbsp;&nbsp;&nbsp;상호작용 - 트래킹 상호작용 추가</span><span class="mc m-i-mem-4-0"><br>&nbsp;&nbsp;&nbsp;기타 - 움직임 오마카세</span><span class="mc m-i-mem-4-1"><br>&nbsp;&nbsp;&nbsp;기타 - 버츄얼용 물리&세팅</span><span class="mc m-i-mem-4-2"><br>&nbsp;&nbsp;&nbsp;기타 - 애니메이션 추가<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-i-mem-4-3"><br>&nbsp;&nbsp;&nbsp;기타 - 배포용 배경화면</span><span class="mc m-i-mem-4-4"><br>&nbsp;&nbsp;&nbsp;기타 - 상호작용 애니메이션 추가<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-x-vbp"><br>&nbsp;&nbsp;&nbsp;VBridger 페이셜 패키지</span><span class="mc m-x-bow"><br>&nbsp;&nbsp;&nbsp;앞으로 숙이기</span><span class="mc m-x-asym"><br>&nbsp;&nbsp;&nbsp;비대칭 얼굴</span><span class="mc m-x-onoff"><br>&nbsp;&nbsp;&nbsp;온/오프 추가 모션(내용 확인 후 가격 조정)<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span></span><span class="mc m-none4-ld">없음</span><span class="mc m-none4-sd">없음</span><span class="mc m-none4-mem">없음</span><br>· 기타 옵션 : <span class="mc m-x-light"><br>&nbsp;&nbsp;&nbsp;모델 조명 설정</span><span class="mc m-x-src"><br>&nbsp;&nbsp;&nbsp;리깅원본파일(cmo3) 구매</span><span class="mc m-x-priv"><br>&nbsp;&nbsp;&nbsp;작업물 6개월 비공개</span><span class="mc m-x-dist"><br>&nbsp;&nbsp;&nbsp;배포용</span><span class="mc m-rush"><br>&nbsp;&nbsp;&nbsp;빠른 마감 (10일 이내)</span><span class="mc m-none5">없음</span><br>· 작업과정 방송송출 및 SNS 공개 : <span class="mc m-sns0">공개 가능합니다</span><span class="mc m-sns1">비공개로 부탁드립니다</span><span class="mc m-sns2">상의 후 결정하고 싶습니다</span><br>· 이벤트 참여 : <span class="mc m-ev-reserve"><br>&nbsp;&nbsp;&nbsp;예약결제 이벤트 (추가 5%)</span><span class="mc m-ev-review"><br>&nbsp;&nbsp;&nbsp;이벤트1 (리뷰 100자 이상 할인)</span><span class="mc m-ev-review20"><br>&nbsp;&nbsp;&nbsp;이벤트2 (리뷰 → 20일 마감)</span><span class="mc m-ev-noncomm"><br>&nbsp;&nbsp;&nbsp;이벤트3 (비상업용 5% 할인)</span><span class="mc m-ev-ev4"><br>&nbsp;&nbsp;&nbsp;이벤트4 (협업 샘플 부족 할인) - 작가: <span class="mc m-e4-1">안미가</span><span class="mc m-e4-7">피치</span><span class="mc m-e4-8">장꽁</span><span class="mc m-e4-9">소맹꽁</span><span class="mc m-e4-10">염감</span><span class="mc m-e4-11">노와</span><span class="mc m-e4-12">cooing</span><span class="mc m-e4-13">mako001</span><span class="mc m-e4-14">비모</span><span class="mc m-e4-15">히루네</span></span><span class="mc m-evnone">없음</span><span class="mfill"><span class="mh">━ 아래 빈칸은 직접 적어주세요 ━</span><span class="mc f-psd"><br>· 일러스트 작가 닉네임 : </span><span class="mc f-i-ld-0-3"><br>· 단순 온/오프 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-ld-0-4"><br>· 단순 움직임 연동 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-ld-0-5"><br>· 물리 움직임 연동 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-sd-0-3"><br>· 단순 온/오프 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-sd-0-4"><br>· 단순 움직임 연동 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-sd-0-5"><br>· 물리 움직임 연동 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-sd-0-6"><br>· 동물 온/오프 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><span class="mc f-i-mem-0-1"><br>· 변환 내용<span class="qv v2"> ×2</span><span class="qv v3"> ×3</span><span class="qv v4"> ×4</span><span class="qv v5"> ×5</span><span class="qv v6"> ×6</span><span class="qv v7"> ×7</span><span class="qv v8"> ×8</span><span class="qv v9"> ×9</span> :<span class="mm k1"><br>&nbsp;&nbsp;&nbsp;1) </span><span class="mm k2"><br>&nbsp;&nbsp;&nbsp;2) </span><span class="mm k3"><br>&nbsp;&nbsp;&nbsp;3) </span><span class="mm k4"><br>&nbsp;&nbsp;&nbsp;4) </span><span class="mm k5"><br>&nbsp;&nbsp;&nbsp;5) </span><span class="mm k6"><br>&nbsp;&nbsp;&nbsp;6) </span><span class="mm k7"><br>&nbsp;&nbsp;&nbsp;7) </span><span class="mm k8"><br>&nbsp;&nbsp;&nbsp;8) </span><span class="mm k9"><br>&nbsp;&nbsp;&nbsp;9) </span></span><br>· 그 외 요청사항 : <br>· 방송 활동명과 방송 플랫폼 (개인용은 사용자 닉네임) : <br>· 방송 공개 예정 일자 (개인용은 비워두세요) : </span></div>
 <div class="side-btns"><button class="btn btn-primary copybtn" type="button" onclick="var b=this,s=b.closest(&#x27;.calc&#x27;),t=s.querySelector(&#x27;.msg&#x27;).innerText,v=parseFloat(getComputedStyle(s.querySelector(&#x27;.w-total&#x27;)).getPropertyValue(&#x27;--t&#x27;))||0;t+=&#x27;\n\n▶ 예상 합계 : &#x27;+Math.round(v).toLocaleString(&#x27;ko-KR&#x27;)+&#x27;원 (자동 계산 · 최종 금액은 작업자 확인 후 확정)&#x27;;function d(ok){b.textContent=ok?&#x27;복사됐어요! 붙여넣어 보내주세요&#x27;:&#x27;복사가 안 되면 의뢰서 칸을 클릭 후 Ctrl+C&#x27;;setTimeout(function(){b.textContent=&#x27;의뢰서 복사하기&#x27;},2200)}function f(){var a=document.createElement(&#x27;tex&#x27;+&#x27;tarea&#x27;);a.value=t;a.style.position=&#x27;fixed&#x27;;a.style.opacity=&#x27;0&#x27;;document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand(&#x27;copy&#x27;)}catch(e){}document.body.removeChild(a);d(ok)}if(navigator.clipboard&amp;&amp;navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){d(1)},f)}else{f()}">의뢰서 복사하기</button></div>
 <div class="warn-box w-ev4">이벤트4를 쓰려면 이벤트 중인 협업작가님을 선택해 주세요.</div>

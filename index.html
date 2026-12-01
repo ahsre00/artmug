@@ -2635,5 +2635,19 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 </aside></div></form></div></section>
 </div>
 <!-- ===== 여기까지 ===== -->
+<script>
+/* 아트머그 등에 iframe 으로 넣었을 때: 페이지 높이를 바깥 페이지에 알려서 스크롤 없이 한 번에 보이게 함 */
+(function(){
+  if(window.parent===window)return;
+  function send(){parent.postMessage({asreH:Math.ceil(document.documentElement.scrollHeight)},'*')}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load',send);setInterval(send,1000);send();
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var el=document.querySelector(a.getAttribute('href'));if(!el)return;
+    e.preventDefault();parent.postMessage({asreY:Math.round(el.getBoundingClientRect().top+window.scrollY)},'*');
+  });
+})();
+</script>
 </body>
 </html>

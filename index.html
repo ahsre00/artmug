@@ -824,7 +824,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 .ar .chip input:checked+span,.ar .qty:has(input:not([value="0"]):checked){background:var(--p-50);border-color:var(--p-500);box-shadow:none}
 /* 예상 견적 창: 윗부분(금액)을 보라색 띠로 구분 */
 .ar .calc-side{padding:0;overflow:hidden}
-.ar .calc-side>h3:first-child{margin:0;padding:18px 22px 0;background:var(--p-500);color:#e3e6ec}
+.ar .calc-side>h3:first-child{margin:0;padding:18px 22px 0;background:var(--p-500);color:#e3e3e6}
 .ar .calc-side>.total{margin:0;padding:2px 22px 4px;background:var(--p-500);color:#fff}
 .ar .calc-side>.total-note{margin:0;padding:0 22px 16px;background:var(--p-500);color:rgba(255,255,255,.8)}
 .ar .calc-side>.lines,.ar .calc-side>.req-t,.ar .calc-side>.copy-hint,.ar .calc-side>.msg,.ar .calc-side>.side-btns,.ar .calc-side>.warn-box,.ar .calc-side>.reset-wrap{margin-left:22px;margin-right:22px}
@@ -836,7 +836,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 /* =================== 배경은 살짝 연보라, 카드·버튼은 흰색 =================== */
 .ar{background:#f5f6f8}
 .ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f5f6f8}
-.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top:1px solid #e3e6ec}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top:1px solid #e3e3e6}
 /* 예약결제 이벤트: 다른 이벤트 카드와 동일 */
 .ar #events .ev.hot{background:#fff;border:1.5px solid #e1e4ea;color:var(--ink)}
 /* 강조 퀄리티 카드도 흰색 바탕 + 보라 테두리만 */
@@ -846,7 +846,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 .ar .chip input:checked+span,.ar .qty:has(input:not([value="0"]):checked){background:#fff;border-color:var(--p-500);color:var(--p-700)}
 .ar .qtabs,.ar .showcase .gtabs,.ar .mseg{background:#fff;border:1.5px solid #e1e4ea}
 .ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .mchip input:checked+span{background:var(--p-500);color:#fff;outline:0}
-.ar .mchip input:checked+span em{color:#e3e6ec}
+.ar .mchip input:checked+span em{color:#e3e3e6}
 .ar .sel,.ar .crow .apick .sel{background:#fff}
 .ar .cf.rec>span{background:#fff}
 .ar .sc-stage{background:#fff;border:1.5px solid #e1e4ea}
@@ -900,7 +900,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 .ar{--p-50:#f4f5f8;--p-100:#ebe7f4;--p-200:#d7d0e8;--p-300:#b8acd6;--p-400:#9585bd;--p-500:#6f5fa8;--p-600:#5c4d92;--p-700:#483c78;--p-900:#1d2130;--line:#e1e4ea;--sub:#5f5a72}
 .ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f5f6f8}
 .ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media{border-color:#e1e4ea}
-.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e6ec}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e3e6}
 .ar .stat strong{color:var(--p-600)}
 .ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{text-decoration-color:var(--p-300)}
 .ar .dup.o{background:#e7f2ec;color:#2f6b4c}
@@ -983,7 +983,7 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 .ar .ca-ev,.ar .ca-ev.hot{background:#f6f4f0;border-color:#ddd7cd;color:#4a453e}
 .ar .soon,.ar .soon2{background:#ece8e1;color:#4a453e}
 .ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#e4dfd6}
-.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e6e1d8}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e3e6}
 .ar .calc{--dk:#4a453e;--lv:#d6cfc3;--lvbg:#f6f4f0}
 .ar .calc .mchip>span em{color:#7d766b}
 .ar .calc .calc-side .btn-primary:hover{background:#3b3732}
@@ -1068,98 +1068,187 @@ counter-reset:wa calc(var(--m)*var(--hm) + var(--hm) - 1) wb calc(2*var(--hm) - 
 .ar .plan li::before{border-color:#6568c8}
 .ar .eyebrow{color:#4447a0}
 /* =================== 웜 차콜 + 살구 오렌지 (최종) =================== */
-.ar{--p-50:#fbf6f2;--p-100:#fbeee5;--p-200:#f3d7c4;--p-300:#f0b48f;--p-400:#eba57a;--p-500:#e07a3f;--p-600:#2b2522;--p-700:#2b2522;--p-900:#1f1a17;--line:#eee6df;--sub:#6b625b;--ink:#2a2320}
-.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#faf8f6}
-.ar .hero{background:#2b2522}
-.ar .hero h1 em{color:#ffd9bf}
-.ar .plan.featured{background:#2b2522}
-.ar .plan.featured .grp,.ar .plan.featured li::before{color:#ffd9bf;border-color:#ffd9bf}
-.ar .plan .tag{background:#ffd9bf;color:#1f1a17}
-.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#2b2522;border-color:#2b2522;color:#fff}
-.ar .nitem .n,.ar .pstep .pn{background:#2b2522}
-.ar .ca-ev,.ar .ca-ev.hot{background:#fbf6f2;border-color:#f3d7c4;color:#2b2522}
-.ar .soon,.ar .soon2{background:#fbeee5;color:#2b2522}
-.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#eee6df}
-.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#efe8e2}
-.ar .stat strong{color:#2b2522}
-.ar .calc{--dk:#2b2522;--lv:#f0d2bd;--lvbg:#fbf6f2}
-.ar .calc .mchip>span em{color:#b0703f}
-.ar .calc .calc-side .btn-primary:hover{background:#d2622a}
-.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#eee6df}
-.ar .calc .chip:hover>span{border-color:#f0b48f}
-.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#6b625b}
+.ar{--p-50:#efeff1;--p-100:#fdf7d8;--p-200:#d6cafd;--p-300:#f8e16e;--p-400:#d6cafd;--p-500:#18181a;--p-600:#18181a;--p-700:#18181a;--p-900:#18181a;--line:#e3e3e6;--sub:#5c5c66;--ink:#18181a}
+.ar,.ar #intro,.ar .quality,.ar .showcase,.ar #events,.ar .collab,.ar .notices,.ar #process,.ar #estimate{background:#f4f4f4}
+.ar .hero{background:#18181a}
+.ar .hero h1 em{color:#f8e16e}
+.ar .plan.featured{background:#18181a}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#f8e16e;border-color:#f8e16e}
+.ar .plan .tag{background:#f8e16e;color:#18181a}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#18181a;border-color:#18181a;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#efeff1;border-color:#d6cafd;color:#18181a}
+.ar .soon,.ar .soon2{background:#fdf7d8;color:#18181a}
+.ar .plan,.ar #events .ev,.ar .ca,.ar .pstep,.ar .stat,.ar .cstep,.ar .chip>span,.ar .qty,.ar .sc-stage,.ar .callout,.ar .period,.ar .qtabs,.ar .showcase .gtabs,.ar .mseg,.ar .nlist,.ar .ca-media,.ar .eyebrow{border-color:#e3e3e6}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e3e6}
+.ar .stat strong{color:#18181a}
+.ar .calc{--dk:#18181a;--lv:#d6cafd;--lvbg:#efeff1}
+.ar .calc .mchip>span em{color:#18181a}
+.ar .calc .calc-side .btn-primary:hover{background:#18181a}
+.ar .calc .chip>span,.ar .calc .qty,.ar .calc .cstep{border-color:#e3e3e6}
+.ar .calc .chip:hover>span{border-color:#f8e16e}
+.ar .calc .qty .memo,.ar .calc .hint,.ar .calc .chip.desc>span small{color:#5c5c66}
 .ar .dup.o{background:#e6f1ef;color:#2f6660}
 .ar .dup.t{background:#f2eee0;color:#6f5d2a}
 .ar .dup.x{background:#efe6ef;color:#7d3f6d}
 
 /* =================== 견적 계산기: 선택한 항목 확실히 구분 =================== */
 .ar .calc .chip>span{position:relative}
-.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#fff1e7;border:2px solid #2b2522;color:#2a2320;font-weight:700}
-.ar .calc .chip input:checked+span::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#2b2522 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#f1ebff;border:2px solid #18181a;color:#18181a;font-weight:700}
+.ar .calc .chip input:checked+span::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#18181a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
 .ar .calc .qty{position:relative}
-.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#2b2522 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
+.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{content:"";position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#18181a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid #fff}
 .ar .calc .qty:has(.sv input:not([value="0"]):checked) .stp .sv>span{background:#fff}
 .ar .calc .chip.toggle input:checked+span::after{display:none}
-.ar .calc .chip.toggle input:checked+span{background:#fff1e7}
+.ar .calc .chip.toggle input:checked+span{background:#f1ebff}
 
-.ar .hero{background:#2b2522}
-.ar .hero h1 em{color:#ffbf94}
-.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#d2622a;text-decoration-color:#f0b48f}
-.ar .ca-kind{color:#e07a3f}
-.ar .grp{color:#e07a3f}
-.ar .plan li::before{border-color:#e07a3f}
-.ar .eyebrow{color:#d2622a}
+.ar .hero{background:#18181a}
+.ar .hero h1 em{color:#f8e16e}
+.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#18181a;text-decoration-color:#f8e16e}
+.ar .ca-kind{color:#18181a}
+.ar .grp{color:#18181a}
+.ar .plan li::before{border-color:#18181a}
+.ar .eyebrow{color:#18181a}
 
 /* 오렌지 포인트 정리: 선택·강조는 오렌지, 큰 면(맨 위·풀 퀄리티)은 웜 차콜 */
-.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#e07a3f;border-color:#e07a3f;color:#fff}
-.ar .nitem .n,.ar .pstep .pn{background:#e07a3f}
-.ar .calc{--dk:#e07a3f;--lv:#f0d2bd;--lvbg:#fbf6f2}
-.ar .calc .cstep>h3 i{background:#2b2522}
-.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em,.ar .calc .cgroup>b,.ar .calc .illu-l{color:#c35a22}
-.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#fff1e7;border-color:#e07a3f;color:#2a2320}
-.ar .calc .chip input:checked+span::after,.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{background-color:#e07a3f}
-.ar .calc .calc-side{border-color:#2b2522}
-.ar .calc .calc-side>h3:first-child,.ar .calc .calc-side>.total,.ar .calc .calc-side>.total-note{background:#2b2522}
-.ar .calc .calc-side>h3:first-child{color:#ffbf94}
-.ar .calc .calc-side .btn-primary{background:#e07a3f}
-.ar .calc .calc-side .btn-primary:hover{background:#c96a32}
-.ar .calc .calc-side .req-t,.ar .calc .calc-side .msg .mh{color:#c35a22}
-.ar .stat strong{color:#d2622a}
-.ar .plan.featured .grp,.ar .plan.featured li::before{color:#ffbf94;border-color:#ffbf94}
-.ar .plan .tag{background:#e07a3f;color:#fff}
-.ar .badge i{background:#ffbf94;box-shadow:0 0 0 4px rgba(255,191,148,.25)}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span{background:#18181a;border-color:#18181a;color:#fff}
+.ar .nitem .n,.ar .pstep .pn{background:#18181a}
+.ar .calc{--dk:#18181a;--lv:#d6cafd;--lvbg:#efeff1}
+.ar .calc .cstep>h3 i{background:#18181a}
+.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em,.ar .calc .cgroup>b,.ar .calc .illu-l{color:#18181a}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){background:#f1ebff;border-color:#18181a;color:#18181a}
+.ar .calc .chip input:checked+span::after,.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{background-color:#18181a}
+.ar .calc .calc-side{border-color:#18181a}
+.ar .calc .calc-side>h3:first-child,.ar .calc .calc-side>.total,.ar .calc .calc-side>.total-note{background:#18181a}
+.ar .calc .calc-side>h3:first-child{color:#f8e16e}
+.ar .calc .calc-side .btn-primary{background:#18181a}
+.ar .calc .calc-side .btn-primary:hover{background:#000000}
+.ar .calc .calc-side .req-t,.ar .calc .calc-side .msg .mh{color:#18181a}
+.ar .stat strong{color:#18181a}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#f8e16e;border-color:#f8e16e}
+.ar .plan .tag{background:#18181a;color:#fff}
+.ar .badge i{background:#f8e16e;box-shadow:0 0 0 4px rgba(248,225,110,.3)}
 
 /* =================== 통일: 이 페이지 팔레트 색만 사용 =================== */
-/* 차콜 #2b2522 · 본문 #2a2320 · 보조 #6b625b · 오렌지 #e07a3f · 진한 오렌지 #c35a22 · 살구 #ffbf94
-   크림 #fff1e7 · 연크림 #fbf6f2 · 배경 #faf8f6 · 선 #eee6df · 진한 선 #f0d2bd */
-.ar{--ink:#2a2320;--sub:#6b625b;--line:#eee6df}
-.ar .nitem p,.ar .mem-notice li,.ar .mem-notice p,.ar .pstep p,.ar .pnote,.ar .ca-desc,.ar .ca-note,.ar .ev .cond,.ar .ev .info{color:#6b625b}
-.ar .nitem p strong{color:#c35a22}
-.ar .calc .cstep>h3,.ar .calc .chip>span,.ar .calc .qty,.ar .calc .nn,.ar .calc .nm,.ar .calc .fl,.ar .calc .stp .qn,.ar .calc-side .lines>div span,.ar .calc-side .msg,.ar .ty-i{color:#2a2320}
-.ar .calc .hint,.ar .calc .qty .memo,.ar .calc .chip.desc>span small,.ar .calc-side .copy-hint{color:#6b625b}
-.ar .calc .mchip>span em,.ar .calc .chip>span em .np{color:#c35a22}
-.ar .sel,.ar .calc .sel,.ar .calc .crow .apick .sel{background:#fff;border-color:#f0d2bd;color:#2a2320}
-.ar .calc .calc-side .lines,.ar .calc .calc-side .lines .sub,.ar .calc .reset-wrap,.ar .ln{border-color:#eee6df}
-.ar .calc .resetbtn{border-color:#eee6df;color:#6b625b}
-.ar #events .ev,.ar #events .ev.hot{border-color:#eee6df}
+/* 차콜 #18181a · 본문 #18181a · 보조 #5c5c66 · 오렌지 #18181a · 진한 오렌지 #18181a · 살구 #f8e16e
+   크림 #f1ebff · 연크림 #efeff1 · 배경 #f4f4f4 · 선 #e3e3e6 · 진한 선 #d6cafd */
+.ar{--ink:#18181a;--sub:#5c5c66;--line:#e3e3e6}
+.ar .nitem p,.ar .mem-notice li,.ar .mem-notice p,.ar .pstep p,.ar .pnote,.ar .ca-desc,.ar .ca-note,.ar .ev .cond,.ar .ev .info{color:#5c5c66}
+.ar .nitem p strong{color:#18181a}
+.ar .calc .cstep>h3,.ar .calc .chip>span,.ar .calc .qty,.ar .calc .nn,.ar .calc .nm,.ar .calc .fl,.ar .calc .stp .qn,.ar .calc-side .lines>div span,.ar .calc-side .msg,.ar .ty-i{color:#18181a}
+.ar .calc .hint,.ar .calc .qty .memo,.ar .calc .chip.desc>span small,.ar .calc-side .copy-hint{color:#5c5c66}
+.ar .calc .mchip>span em,.ar .calc .chip>span em .np{color:#18181a}
+.ar .sel,.ar .calc .sel,.ar .calc .crow .apick .sel{background:#fff;border-color:#d6cafd;color:#18181a}
+.ar .calc .calc-side .lines,.ar .calc .calc-side .lines .sub,.ar .calc .reset-wrap,.ar .ln{border-color:#e3e3e6}
+.ar .calc .resetbtn{border-color:#e3e3e6;color:#5c5c66}
+.ar #events .ev,.ar #events .ev.hot{border-color:#e3e3e6}
 /* 중복 신청 표시도 팔레트 안에서 구분 */
-.ar .dup.o{background:#fff1e7;color:#c35a22}
-.ar .dup.t{background:#fbf6f2;color:#6b625b;border:1px solid #eee6df}
-.ar .dup.x{background:#2b2522;color:#fff}
+.ar .dup.o{background:#f1ebff;color:#18181a}
+.ar .dup.t{background:#efeff1;color:#5c5c66;border:1px solid #e3e3e6}
+.ar .dup.x{background:#18181a;color:#fff}
 /* 영상 자리·이미지 자리 배경: 차콜 */
-.ar .vbox,.ar .showcase .vbox,.ar .ca-media{background:#2b2522}
-.ar .soon,.ar .soon2,.ar .ca-st{background:#fbf6f2;border-color:#f0d2bd}
-.ar .soon2 b,.ar .soon b{color:#c35a22}
-.ar .ca-ev,.ar .ca-ev.hot{background:#fff1e7;border-color:#f0d2bd;color:#c35a22}
-.ar .ca-kind{color:#e07a3f}
-.ar .calc .incx{color:#c35a22}
+.ar .vbox,.ar .showcase .vbox,.ar .ca-media{background:#18181a}
+.ar .soon,.ar .soon2,.ar .ca-st{background:#efeff1;border-color:#d6cafd}
+.ar .soon2 b,.ar .soon b{color:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f1ebff;border-color:#d6cafd;color:#18181a}
+.ar .ca-kind{color:#18181a}
+.ar .calc .incx{color:#18181a}
 
-.ar .stat strong,.ar .eyebrow,.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#c35a22}
-.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#eee6df}
-.ar .mem-notice,.ar .chip>span,.ar .cf>span{border-color:#eee6df}
-.ar .soon b,.ar .soon2 b{border-color:#f0d2bd}
-.ar .ev4box .sel,.ar .calc .ev4box .sel{border-color:#f0d2bd;background:#fff}
-.ar .chk input{accent-color:#e07a3f}
+.ar .stat strong,.ar .eyebrow,.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a{color:#18181a}
+.ar .quality,.ar .showcase,.ar #events,.ar .notices,.ar #process,.ar #estimate{border-top-color:#e3e3e6}
+.ar .mem-notice,.ar .chip>span,.ar .cf>span{border-color:#e3e3e6}
+.ar .soon b,.ar .soon2 b{border-color:#d6cafd}
+.ar .ev4box .sel,.ar .calc .ev4box .sel{border-color:#d6cafd;background:#fff}
+.ar .chk input{accent-color:#18181a}
+
+/* =================== 세이지 팔레트 보정: 글씨 대비 + 채움 버튼 =================== */
+.ar .eyebrow,.ar .stat strong,.ar .calc .prc,.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em,
+.ar .calc .cgroup>b,.ar .calc .illu-l,.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a,.ar .nitem p strong,.ar .calc-side .req-t,.ar .calc-side .msg .mh,.ar .calc .incx,.ar .ca-ev,.ar .ca-ev.hot,.ar .soon b,.ar .soon2 b,.ar .calc .mchip>span em{color:#18181a}
+.ar .grp,.ar .ca-kind{color:#18181a}
+.ar .plan li::before{border-color:#18181a}
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span,.ar .calc .mchip input:checked+span{background:#18181a;border-color:#18181a;color:#18181a;font-weight:800}
+.ar .calc .mchip input:checked+span em{color:#18181a}
+.ar .nitem .n,.ar .pstep .pn{background:#18181a;color:#18181a}
+.ar .calc .calc-side .btn-primary{background:#18181a;color:#18181a;font-weight:800}
+.ar .calc .calc-side .btn-primary:hover{background:#000000}
+.ar .calc .cstep>h3 i{background:#18181a;color:#fff}
+.ar .plan .tag{background:#d6cafd;color:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f8e16e;border-color:#d6cafd}
+.ar .dup.o{background:#f1ebff;color:#18181a}
+.ar .dup.t{background:#f8e16e;color:#18181a;border-color:#d6cafd}
+.ar .dup.x{background:#18181a;color:#fff}
+.ar .calc .calc-side>h3:first-child,.ar .hero h1 em{color:#f8e16e}
+.ar .soon,.ar .soon2{background:#f1ebff}
+.ar .chk input{accent-color:#18181a}
+
+/* =================== 틸 팔레트 최종 보정 (채움 버튼은 흰 글씨) =================== */
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span,.ar .calc .mchip input:checked+span{background:#18181a;border-color:#18181a;color:#FFFFFF}
+.ar .calc .mchip input:checked+span em{color:#f8e16e}
+.ar .nitem .n,.ar .pstep .pn{background:#6d27d9;color:#FFFFFF}
+.ar .calc .calc-side .btn-primary{background:#18181a;color:#FFFFFF}
+.ar .calc .calc-side .btn-primary:hover{background:#18181a}
+.ar .calc .chip input:checked+span::after,.ar .calc .qty:has(.sv input:not([value="0"]):checked)::after{background-color:#6d27d9}
+.ar .plan .tag{background:#f8e16e;color:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#f8e16e;border-color:#d6cafd;color:#18181a}
+.ar .dup.t{background:#f8e16e}
+.ar .badge i{background:#f8e16e;box-shadow:0 0 0 4px rgba(248,225,110,.3)}
+.ar .chk input{accent-color:#18181a}
+
+/* 밝은 하늘색(#6d27d9) 위 글씨는 진하게 */
+.ar .nitem .n,.ar .pstep .pn{color:#18181a}
+.ar .calc .mchip input:checked+span em{color:#f8e16e}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fdf7d8;border-color:#d6cafd;color:#18181a}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){border-color:#18181a}
+
+/* 코랄(#6d27d9) 위 번호는 흰 글씨 */
+.ar .nitem .n,.ar .pstep .pn{background:#6d27d9;color:#FFFFFF}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fdf7d8;border-color:#f8e16e;color:#5a1fb8}
+.ar .dup.t{background:#fdf7d8;border-color:#f8e16e}
+
+/* 글 가독성 보정 */
+.ar .plan .tag{background:#f8e16e;color:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fdf7d8;border-color:#d6cafd;color:#5a1fb8}
+.ar .calc .chip.toggle>span i{border-color:#d6cafd}
+.ar .stp .sv>span,.ar .stp .gm,.ar .stp .gp,.ar .calc .stp .sv>span,.ar .calc .stp .gm,.ar .calc .stp .gp{border-color:#d6cafd}
+
+/* 참고 색 조합: 피치 #f8e16e · 살구 #f8e16e · 오렌지 #6d27d9 · 네이비 #18181a · 블루그레이 #a78cfb */
+.ar .plan .tag{background:#f8e16e;color:#18181a}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fdf7d8;border-color:#f8e16e;color:#5a1fb8}
+.ar .dup.t{background:#fdf7d8;border-color:#f8e16e;color:#5a1fb8}
+.ar .dup.o{background:#efeaff;color:#18181a}
+.ar .calc .stp .sv>span,.ar .calc .stp .gm,.ar .calc .stp .gp,.ar .calc .mseg,.ar .calc .chip.toggle>span i{border-color:#a78cfb}
+.ar .calc .chip input:checked+span,.ar .calc .qty:has(.sv input:not([value="0"]):checked){border-color:#6d27d9}
+.ar .calc .calc-side .btn-primary{background:#6d27d9;color:#FFFFFF}
+.ar .calc .calc-side .btn-primary:hover{background:#5a1fb8}
+.ar .ca-kind,.ar .grp{color:#5c5c66}
+.ar .plan.featured .grp,.ar .plan.featured li::before{color:#f8e16e;border-color:#f8e16e}
+.ar .plan li::before{border-color:#f8e16e}
+
+/* 참고 색 조합: 블루 #18181a · 아쿠아 #a78cfb · 크림 #efeff1 · 라임 #f8e16e · 그린 #6d27d9 */
+.ar .plan .tag{background:#f8e16e;color:#18181a}
+.ar .soon,.ar .soon2{background:#efeff1}
+.ar .callout,.ar .period{background:#FFFFFF;border-color:#efeff1}
+.ar .eyebrow{background:#efeff1;border-color:#efeff1;color:#18181a}
+.ar .dup.o{background:#efeaff;color:#18181a}
+.ar .dup.t{background:#fdf7d8;border-color:#f8e16e;color:#5a1fb8}
+.ar .ca-ev,.ar .ca-ev.hot{background:#fdf7d8;border-color:#f8e16e;color:#5a1fb8}
+
+/* 참고 색 조합: 옐로 #F8E16E · 라이트그레이 #F4F4F4 · 라벤더 #A78CFB · 퍼플 #6D27D9 · 블랙 #18181A */
+.ar .qtab:has(input:checked)>span,.ar .showcase .gtab:has(input:checked)>span,.ar .showcase .tab:has(input:checked)>span,.ar .cf:has(input:checked)>span,.ar .calc .mchip input:checked+span{background:#6D27D9;border-color:#6D27D9;color:#FFFFFF}
+.ar .calc .mchip input:checked+span em{color:#F8E16E}
+.ar .eyebrow{background:#F8E16E;border-color:#F8E16E;color:#18181A}
+.ar .stat strong,.ar .calc .prc,.ar .calc .chip>span em,.ar .calc .qty .nm em,.ar .calc .chip.big>span em,.ar .calc .chip.desc>span b em,.ar .calc .chip.toggle>span em,.ar .calc .cgroup>b,.ar .calc .illu-l,.ar .ca-name a,.ar .ca-desc a,.ar .ca-note a,.ar .nitem p strong,.ar .calc-side .req-t,.ar .calc-side .msg .mh,.ar .calc .incx{color:#6D27D9}
+.ar .grp,.ar .ca-kind{color:#6D27D9}
+.ar .plan li::before{border-color:#A78CFB}
+.ar .plan .tag{background:#F8E16E;color:#18181A}
+.ar .ca-ev,.ar .ca-ev.hot{background:#FDF7D8;border-color:#F8E16E;color:#18181A}
+.ar .dup.o{background:#EFEAFF;color:#6D27D9}
+.ar .dup.t{background:#FDF7D8;border-color:#F8E16E;color:#18181A}
+.ar .dup.x{background:#18181A;color:#FFFFFF}
+.ar .calc .crow .apick .sel{border-color:#6D27D9;color:#6D27D9}
+.ar .soon,.ar .soon2{background:#EFEAFF}
+.ar .plan.featured .grp{color:#F8E16E}
+.ar .plan.featured li::before{border-color:#F8E16E}
 .ar .sgroup.g-ld:has(input[name="asre-s-ld"][value="ld-over"]:checked) .sp.p-ld-over{display:block}
 .ar .sgroup.g-ld:not(:has(input[name="asre-s-ld"]:checked)) .sp.p-ld-over{display:block}
 .ar .sgroup.g-ld:has(input[name="asre-s-ld"][value="ld-full"]:checked) .sp.p-ld-full{display:block}
